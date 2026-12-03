@@ -14,6 +14,9 @@ to Python, remove the PD controller, and get position regulation with DDPG inste
 | `env.py` | Regulation task with **no PD controller**: the agent's action is the joint torque. |
 | `train_ddpg.py` | DDPG training. Reuses `Agent` from `../ddpg_torch.py` (the pendulum project) with 2 actions. |
 | `evaluate.py` | Runs a trained policy from the `parat.m` start and compares it with PD (plots + metrics). |
+| `compare_runs.py` | Evaluates every run (best and last weights, 4 s) against PD; writes `results/ddpg/`. |
+| `live_view.py` | Pygame window: the policy in real time next to a PD ghost, with torque vs gravity bars; SPACE pushes the arm. |
+| `explainer.html` | Turkish walkthrough of this stage, with an interactive arm that replays the PD and DDPG runs. |
 
 ## 1. The port matches MATLAB
 
@@ -63,10 +66,57 @@ python manipulator/evaluate.py manipulator/runs/l1/seed0
 
 ## 3. Results
 
-**In progress.** A first attempt with the quadratic reward (3 seeds) was cut off at
-episode 172 when the app closed; by then the noise-free policy was still 15–26° from the
-target on average and improving slowly. The current comparison is the quadratic vs the L1
-reward, 3 seeds each, 400 episodes. Results and plots will be added here when it finishes.
+Quadratic vs L1 error reward, 3 seeds each, 400 episodes. Every policy is run noise-free
+from `q = [0, 0]` for **4 s**, twice the 2 s training episode, to check that it keeps holding.
+Band = both joints within 0.01 rad (0.57°).
 
-`explainer.html` is a Turkish walkthrough of this stage (MATLAB files, PD baseline, port
-check, DDPG setup), with an interactive arm that replays the PD run.
+```bash
+python manipulator/compare_runs.py
+python manipulator/live_view.py manipulator/runs/l1/seed1          # watch it (--last for final weights)
+```
+
+| run | weights | error q1 / q2 [deg], 1.5–2 s | in band | error q1 / q2 [deg], 3.5–4 s | in band | peak torque [Nm] |
+|---|---|---|---|---|---|---|
+| PD (parat.m) | – | 0.10 / 0.04 | 100% | 0.10 / 0.04 | 100% | 9870.3 |
+| quad seed 0 | best | 7.51 / 2.18 | 0% | 9.29 / 5.02 | 0% | 60.0 |
+| quad seed 0 | last | 23.54 / 3.97 | 0% | 23.54 / 3.96 | 0% | 60.0 |
+| quad seed 1 | best | 2.87 / 12.67 | 0% | 1.24 / 17.59 | 0% | 60.0 |
+| quad seed 1 | last | 7.97 / 19.54 | 0% | 7.53 / 19.78 | 0% | 60.0 |
+| quad seed 2 | best | 0.65 / 3.26 | 0% | 0.69 / 2.75 | 0% | 60.0 |
+| quad seed 2 | last | 9.61 / 9.08 | 0% | 8.29 / 8.65 | 0% | 60.0 |
+| l1 seed 0 | best | 0.77 / 0.11 | 0% | 0.77 / 0.11 | 0% | 60.0 |
+| l1 seed 0 | last | 1.39 / 1.58 | 0% | 1.38 / 1.58 | 0% | 60.0 |
+| **l1 seed 1** | **best** | **0.22 / 0.16** | **100%** | **0.22 / 0.16** | **100%** | 60.0 |
+| l1 seed 1 | last | 2.29 / 2.77 | 0% | 2.30 / 2.79 | 0% | 60.0 |
+| l1 seed 2 | best | 2.88 / 0.61 | 0% | 2.60 / 0.51 | 0% | 60.0 |
+| l1 seed 2 | last | 5.70 / 8.50 | 0% | 7.23 / 10.75 | 0% | 60.0 |
+
+"best" = the checkpoint with the best eval score during training; "last" = weights after
+episode 399. Plots: [`learning_curves.png`](results/ddpg/learning_curves.png),
+[`errors.png`](results/ddpg/errors.png), and for L1 seed 1
+[`joints`](results/ddpg/l1_seed1_best_joints.png) / [`torques`](results/ddpg/l1_seed1_best_torques.png).
+Training logs are in `results/ddpg/logs/`; checkpoints stay local (not in Git).
+
+What this shows:
+
+1. **DDPG regulates the arm with the PD controller removed.** The best policy (L1, seed 1)
+   enters the band at 0.74 s with no overshoot and holds 0.22° / 0.16° through 4 s.
+   Its holding torque at the target is [14.11, −3.22] Nm against a gravity torque of
+   [13.96, −3.27] Nm: it learned gravity compensation from the reward alone.
+2. **The L1 reward works much better than the quadratic one.** Worst-joint error of the best
+   checkpoints: 0.77 / 0.22 / 2.88° (L1) vs 7.51 / 12.67 / 3.26° (quadratic). Still, only
+   1 of the 6 runs reaches the band.
+3. **The final weights are worse than the best checkpoint in all six runs** (L1 seed 1:
+   0.22 / 0.16° → 2.29 / 2.77°). The eval error keeps jumping during training
+   (`learning_curves.png`), so keeping the best checkpoint matters.
+4. **The policies settle to a constant offset and hold it**: the errors at 1.5–2 s and
+   3.5–4 s are the same, so there is no drift or oscillation, but there is a steady-state error.
+5. **PD is still more precise (0.10 / 0.04°) and faster (0.11 s)**, but it uses up to 9870 Nm,
+   while DDPG is capped at 60 / 20 Nm. This is not a torque-fair comparison; a PD with the
+   same limits would be the fair baseline.
+
+Caveats: 3 seeds and 400 episodes per reward; the "best" checkpoint is picked on the same
+start state it is evaluated on.
+
+**History.** A first attempt with the quadratic reward was cut off at episode 172 when the
+app closed (logs in `results/ddpg/logs/interrupted_quad/`); it was then 15–26° from the target.

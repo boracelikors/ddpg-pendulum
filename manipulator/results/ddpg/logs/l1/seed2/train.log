@@ -1,0 +1,402 @@
+# {'episodes': 400, 'seed': 2, 'noise': 0.1, 'init_noise': 0.1, 'warmup': 1000, 'eval_every': 5, 'reward': 'l1', 'out': 'manipulator\\runs\\l1\\seed2'}
+episode 0 score -732.43 at_target 0/200 first_hit 200 final_err_deg 147.028 54.122 closs 0.5991 | eval score -664.75 at_target 0/200 first_hit 200 final_err_deg 140.594 39.537 final_speed 0.419 0.240 *best* t 4s
+episode 1 score -706.29 at_target 0/200 first_hit 200 final_err_deg 139.556 59.196 closs 0.0069 t 9s
+episode 2 score -707.84 at_target 0/200 first_hit 200 final_err_deg 137.364 47.703 closs 0.0030 t 14s
+episode 3 score -717.95 at_target 0/200 first_hit 200 final_err_deg 148.964 63.167 closs 0.0043 t 19s
+episode 4 score -710.02 at_target 0/200 first_hit 200 final_err_deg 136.898 53.888 closs 0.0060 t 24s
+episode 5 score -446.82 at_target 0/200 first_hit 200 final_err_deg 148.322 31.157 closs 0.0091 | eval score -521.77 at_target 0/200 first_hit 200 final_err_deg 137.439 28.526 final_speed 0.257 0.911 *best* t 29s
+episode 6 score -465.36 at_target 0/200 first_hit 200 final_err_deg 113.959 16.032 closs 0.0073 t 35s
+episode 7 score -387.95 at_target 0/200 first_hit 200 final_err_deg 105.458 11.440 closs 0.0113 t 40s
+episode 8 score -578.14 at_target 0/200 first_hit 200 final_err_deg 108.003 197.456 closs 0.0246 t 45s
+episode 9 score -662.37 at_target 0/200 first_hit 200 final_err_deg 144.906 214.870 closs 0.0617 t 49s
+episode 10 score -535.53 at_target 0/200 first_hit 200 final_err_deg 101.236 28.085 closs 0.0219 | eval score -650.44 at_target 0/200 first_hit 200 final_err_deg 115.183 184.355 final_speed 0.424 3.135 t 54s
+episode 11 score -480.19 at_target 0/200 first_hit 200 final_err_deg 12.841 178.054 closs 0.0396 t 59s
+episode 12 score -407.15 at_target 0/200 first_hit 200 final_err_deg 66.408 121.120 closs 0.0628 t 64s
+episode 13 score -412.46 at_target 0/200 first_hit 200 final_err_deg 139.605 81.833 closs 0.0764 t 69s
+episode 14 score -406.52 at_target 0/200 first_hit 200 final_err_deg 158.069 36.470 closs 0.0349 t 74s
+episode 15 score -439.97 at_target 1/200 first_hit 74 final_err_deg 186.473 4.739 closs 0.1206 | eval score -491.52 at_target 0/200 first_hit 200 final_err_deg 180.114 5.064 final_speed 1.849 0.246 *best* t 79s
+episode 16 score -497.54 at_target 0/200 first_hit 200 final_err_deg 190.123 1.864 closs 0.0190 t 84s
+episode 17 score -501.76 at_target 0/200 first_hit 200 final_err_deg 222.722 20.157 closs 0.2019 t 89s
+episode 18 score -479.43 at_target 0/200 first_hit 200 final_err_deg 221.650 19.408 closs 0.0618 t 94s
+episode 19 score -485.48 at_target 0/200 first_hit 200 final_err_deg 221.301 21.030 closs 0.0362 t 99s
+episode 20 score -538.89 at_target 1/200 first_hit 60 final_err_deg 218.994 27.116 closs 0.1036 | eval score -514.10 at_target 0/200 first_hit 200 final_err_deg 217.902 23.929 final_speed 0.980 0.431 t 104s
+episode 21 score -456.10 at_target 0/200 first_hit 200 final_err_deg 216.410 18.751 closs 0.0701 t 109s
+episode 22 score -500.80 at_target 0/200 first_hit 200 final_err_deg 220.774 25.731 closs 0.3571 t 114s
+episode 23 score -477.50 at_target 0/200 first_hit 200 final_err_deg 210.390 15.629 closs 0.0171 t 119s
+episode 24 score -446.02 at_target 0/200 first_hit 200 final_err_deg 203.698 9.985 closs 0.0315 t 124s
+episode 25 score -448.66 at_target 0/200 first_hit 200 final_err_deg 208.271 18.300 closs 0.2239 | eval score -456.99 at_target 0/200 first_hit 200 final_err_deg 207.122 16.301 final_speed 0.953 0.617 *best* t 129s
+episode 26 score -453.49 at_target 0/200 first_hit 200 final_err_deg 208.046 15.824 closs 0.0765 t 134s
+episode 27 score -435.32 at_target 0/200 first_hit 200 final_err_deg 199.291 9.870 closs 0.0307 t 139s
+episode 28 score -417.86 at_target 0/200 first_hit 200 final_err_deg 193.229 14.276 closs 0.1751 t 144s
+episode 29 score -395.25 at_target 0/200 first_hit 200 final_err_deg 178.147 7.299 closs 0.0825 t 149s
+episode 30 score -389.47 at_target 0/200 first_hit 200 final_err_deg 174.865 7.688 closs 0.0432 | eval score -382.06 at_target 0/200 first_hit 200 final_err_deg 168.684 8.377 final_speed 2.307 1.079 *best* t 156s
+episode 31 score -340.43 at_target 0/200 first_hit 200 final_err_deg 141.104 12.302 closs 0.1336 t 161s
+episode 32 score -303.68 at_target 0/200 first_hit 200 final_err_deg 83.799 40.999 closs 0.0798 t 166s
+episode 33 score -306.06 at_target 0/200 first_hit 200 final_err_deg 65.844 48.292 closs 0.0631 t 171s
+episode 34 score -244.65 at_target 0/200 first_hit 200 final_err_deg 44.546 41.237 closs 0.1466 t 176s
+episode 35 score -244.35 at_target 0/200 first_hit 200 final_err_deg 44.795 45.058 closs 0.0962 | eval score -242.99 at_target 0/200 first_hit 200 final_err_deg 39.849 44.256 final_speed 0.131 0.184 *best* t 182s
+episode 36 score -218.34 at_target 0/200 first_hit 200 final_err_deg 29.464 36.183 closs 0.2523 t 186s
+episode 37 score -214.17 at_target 0/200 first_hit 200 final_err_deg 32.030 29.906 closs 0.0573 t 191s
+episode 38 score -194.32 at_target 0/200 first_hit 200 final_err_deg 30.473 24.329 closs 0.1005 t 195s
+episode 39 score -178.54 at_target 0/200 first_hit 200 final_err_deg 28.409 17.927 closs 0.0979 t 201s
+episode 40 score -180.89 at_target 0/200 first_hit 200 final_err_deg 24.450 17.923 closs 0.0767 | eval score -158.11 at_target 0/200 first_hit 200 final_err_deg 24.523 12.021 final_speed 0.009 0.038 *best* t 206s
+episode 41 score -160.44 at_target 0/200 first_hit 200 final_err_deg 29.918 8.237 closs 0.2327 t 211s
+episode 42 score -164.96 at_target 0/200 first_hit 200 final_err_deg 25.129 7.814 closs 0.1050 t 217s
+episode 43 score -153.42 at_target 0/200 first_hit 200 final_err_deg 25.857 2.534 closs 0.1230 t 223s
+episode 44 score -138.13 at_target 0/200 first_hit 200 final_err_deg 23.424 2.292 closs 0.1400 t 229s
+episode 45 score -132.84 at_target 0/200 first_hit 200 final_err_deg 20.224 0.220 closs 0.1821 | eval score -137.46 at_target 0/200 first_hit 200 final_err_deg 21.645 5.733 final_speed 0.020 0.021 *best* t 235s
+episode 46 score -130.70 at_target 0/200 first_hit 200 final_err_deg 19.191 1.123 closs 0.1113 t 240s
+episode 47 score -136.86 at_target 0/200 first_hit 200 final_err_deg 18.817 5.866 closs 0.1323 t 245s
+episode 48 score -123.88 at_target 1/200 first_hit 73 final_err_deg 13.831 0.598 closs 0.1150 t 250s
+episode 49 score -132.55 at_target 0/200 first_hit 200 final_err_deg 13.035 4.377 closs 0.1448 t 255s
+episode 50 score -140.80 at_target 0/200 first_hit 200 final_err_deg 14.956 2.911 closs 0.2165 | eval score -115.86 at_target 0/200 first_hit 200 final_err_deg 13.425 3.408 final_speed 0.009 0.033 *best* t 260s
+episode 51 score -109.02 at_target 0/200 first_hit 200 final_err_deg 11.546 2.830 closs 0.1193 t 265s
+episode 52 score -103.11 at_target 0/200 first_hit 200 final_err_deg 17.820 2.045 closs 0.1870 t 270s
+episode 53 score -117.44 at_target 0/200 first_hit 200 final_err_deg 12.354 2.820 closs 0.1365 t 275s
+episode 54 score -106.43 at_target 0/200 first_hit 200 final_err_deg 11.023 1.811 closs 0.1850 t 280s
+episode 55 score -106.74 at_target 0/200 first_hit 200 final_err_deg 4.744 7.448 closs 0.1643 | eval score -121.66 at_target 0/200 first_hit 200 final_err_deg 5.905 10.648 final_speed 0.064 0.011 t 286s
+episode 56 score -122.88 at_target 0/200 first_hit 200 final_err_deg 6.684 3.974 closs 0.1055 t 291s
+episode 57 score -117.22 at_target 0/200 first_hit 200 final_err_deg 13.008 6.226 closs 0.1799 t 296s
+episode 58 score -120.96 at_target 0/200 first_hit 200 final_err_deg 4.290 4.547 closs 0.3825 t 301s
+episode 59 score -110.29 at_target 0/200 first_hit 200 final_err_deg 11.700 2.700 closs 0.1790 t 306s
+episode 60 score -112.48 at_target 0/200 first_hit 200 final_err_deg 5.921 3.091 closs 0.1113 | eval score -105.22 at_target 0/200 first_hit 200 final_err_deg 6.797 4.953 final_speed 0.031 0.037 *best* t 311s
+episode 61 score -102.82 at_target 0/200 first_hit 200 final_err_deg 2.655 3.844 closs 0.1054 t 316s
+episode 62 score -97.65 at_target 0/200 first_hit 200 final_err_deg 2.749 4.452 closs 0.0831 t 321s
+episode 63 score -114.49 at_target 0/200 first_hit 200 final_err_deg 8.965 3.558 closs 0.1686 t 327s
+episode 64 score -154.51 at_target 0/200 first_hit 200 final_err_deg 21.476 16.166 closs 1.0699 t 332s
+episode 65 score -113.61 at_target 0/200 first_hit 200 final_err_deg 1.865 3.037 closs 0.1793 | eval score -87.79 at_target 0/200 first_hit 200 final_err_deg 0.327 0.676 final_speed 0.032 0.001 *best* t 337s
+episode 66 score -97.85 at_target 0/200 first_hit 200 final_err_deg 3.729 4.850 closs 0.0884 t 343s
+episode 67 score -102.21 at_target 0/200 first_hit 200 final_err_deg 1.529 5.640 closs 0.0676 t 348s
+episode 68 score -97.09 at_target 0/200 first_hit 200 final_err_deg 11.887 3.405 closs 0.3018 t 354s
+episode 69 score -115.86 at_target 0/200 first_hit 200 final_err_deg 7.765 5.043 closs 0.1008 t 360s
+episode 70 score -135.57 at_target 0/200 first_hit 200 final_err_deg 11.288 7.700 closs 0.0996 | eval score -123.77 at_target 0/200 first_hit 200 final_err_deg 6.864 7.550 final_speed 0.094 0.002 t 366s
+episode 71 score -121.85 at_target 0/200 first_hit 200 final_err_deg 4.643 6.351 closs 0.1272 t 373s
+episode 72 score -133.08 at_target 0/200 first_hit 200 final_err_deg 5.808 6.796 closs 0.1680 t 378s
+episode 73 score -110.72 at_target 0/200 first_hit 200 final_err_deg 5.608 2.724 closs 0.1040 t 384s
+episode 74 score -100.49 at_target 0/200 first_hit 200 final_err_deg 7.790 3.334 closs 0.2398 t 390s
+episode 75 score -124.47 at_target 0/200 first_hit 200 final_err_deg 11.640 8.017 closs 0.3208 | eval score -107.82 at_target 0/200 first_hit 200 final_err_deg 3.981 8.857 final_speed 0.128 0.111 t 396s
+episode 76 score -108.91 at_target 0/200 first_hit 200 final_err_deg 5.389 2.106 closs 0.1626 t 401s
+episode 77 score -101.19 at_target 2/200 first_hit 80 final_err_deg 6.471 3.564 closs 0.1434 t 407s
+episode 78 score -114.04 at_target 0/200 first_hit 200 final_err_deg 6.778 3.862 closs 0.3126 t 412s
+episode 79 score -92.49 at_target 0/200 first_hit 200 final_err_deg 5.538 0.685 closs 0.1485 t 417s
+episode 80 score -128.82 at_target 3/200 first_hit 94 final_err_deg 16.371 8.937 closs 0.5858 | eval score -94.48 at_target 0/200 first_hit 200 final_err_deg 5.039 0.416 final_speed 0.098 0.014 t 423s
+episode 81 score -116.16 at_target 0/200 first_hit 200 final_err_deg 3.390 2.592 closs 0.0874 t 428s
+episode 82 score -99.74 at_target 0/200 first_hit 200 final_err_deg 5.240 5.118 closs 0.1165 t 434s
+episode 83 score -100.51 at_target 0/200 first_hit 200 final_err_deg 8.139 0.954 closs 0.1579 t 440s
+episode 84 score -99.21 at_target 0/200 first_hit 200 final_err_deg 10.688 1.699 closs 0.2850 t 445s
+episode 85 score -104.48 at_target 0/200 first_hit 200 final_err_deg 5.882 0.374 closs 0.1980 | eval score -93.20 at_target 0/200 first_hit 200 final_err_deg 6.671 0.171 final_speed 0.033 0.006 t 451s
+episode 86 score -104.35 at_target 0/200 first_hit 200 final_err_deg 7.417 1.339 closs 0.1115 t 458s
+episode 87 score -88.40 at_target 2/200 first_hit 68 final_err_deg 5.811 0.597 closs 0.1756 t 464s
+episode 88 score -115.73 at_target 0/200 first_hit 200 final_err_deg 9.721 2.715 closs 0.2369 t 469s
+episode 89 score -100.20 at_target 0/200 first_hit 200 final_err_deg 6.512 0.811 closs 0.1205 t 475s
+episode 90 score -114.65 at_target 0/200 first_hit 200 final_err_deg 8.351 5.204 closs 0.1761 | eval score -104.51 at_target 0/200 first_hit 200 final_err_deg 9.259 4.528 final_speed 0.010 0.004 t 481s
+episode 91 score -104.48 at_target 0/200 first_hit 200 final_err_deg 5.412 0.186 closs 0.2693 t 487s
+episode 92 score -102.92 at_target 0/200 first_hit 200 final_err_deg 8.252 3.719 closs 0.3564 t 493s
+episode 93 score -94.40 at_target 0/200 first_hit 200 final_err_deg 5.671 3.467 closs 0.2850 t 498s
+episode 94 score -103.90 at_target 2/200 first_hit 100 final_err_deg 6.980 0.835 closs 0.2018 t 504s
+episode 95 score -88.09 at_target 0/200 first_hit 200 final_err_deg 5.143 3.741 closs 0.1371 | eval score -101.17 at_target 0/200 first_hit 200 final_err_deg 7.720 4.602 final_speed 0.007 0.010 t 510s
+episode 96 score -91.99 at_target 30/200 first_hit 145 final_err_deg 0.544 0.471 closs 0.0997 t 516s
+episode 97 score -79.46 at_target 0/200 first_hit 200 final_err_deg 3.401 4.634 closs 0.2338 t 522s
+episode 98 score -109.00 at_target 0/200 first_hit 200 final_err_deg 8.507 2.001 closs 0.4571 t 530s
+episode 99 score -98.64 at_target 0/200 first_hit 200 final_err_deg 3.630 1.402 closs 0.3217 t 537s
+episode 100 score -94.13 at_target 0/200 first_hit 200 final_err_deg 6.278 0.517 closs 0.1178 | eval score -91.45 at_target 4/200 first_hit 77 final_err_deg 5.651 0.798 final_speed 0.016 0.014 t 543s
+episode 101 score -97.46 at_target 0/200 first_hit 200 final_err_deg 5.728 0.706 closs 0.1946 t 549s
+episode 102 score -85.66 at_target 0/200 first_hit 200 final_err_deg 4.717 1.888 closs 0.1812 t 555s
+episode 103 score -118.66 at_target 0/200 first_hit 200 final_err_deg 2.486 3.352 closs 0.4751 t 562s
+episode 104 score -95.90 at_target 0/200 first_hit 200 final_err_deg 7.028 3.492 closs 0.3927 t 568s
+episode 105 score -95.70 at_target 0/200 first_hit 200 final_err_deg 1.026 4.688 closs 0.1257 | eval score -103.43 at_target 0/200 first_hit 200 final_err_deg 5.639 7.171 final_speed 0.014 0.009 t 574s
+episode 106 score -90.43 at_target 0/200 first_hit 200 final_err_deg 1.618 3.848 closs 0.1298 t 580s
+episode 107 score -84.29 at_target 0/200 first_hit 200 final_err_deg 1.693 1.631 closs 0.1676 t 586s
+episode 108 score -86.60 at_target 13/200 first_hit 124 final_err_deg 1.785 1.406 closs 0.2271 t 593s
+episode 109 score -93.65 at_target 0/200 first_hit 200 final_err_deg 3.679 0.543 closs 0.1841 t 599s
+episode 110 score -85.24 at_target 1/200 first_hit 70 final_err_deg 6.358 4.828 closs 0.5169 | eval score -113.14 at_target 0/200 first_hit 200 final_err_deg 12.340 3.417 final_speed 0.002 0.001 t 605s
+episode 111 score -106.59 at_target 0/200 first_hit 200 final_err_deg 4.185 1.353 closs 0.2592 t 611s
+episode 112 score -86.41 at_target 0/200 first_hit 200 final_err_deg 6.766 2.067 closs 0.3581 t 617s
+episode 113 score -124.73 at_target 0/200 first_hit 200 final_err_deg 5.815 6.026 closs 0.3069 t 624s
+episode 114 score -97.36 at_target 2/200 first_hit 73 final_err_deg 3.975 4.360 closs 0.2220 t 630s
+episode 115 score -81.50 at_target 3/200 first_hit 78 final_err_deg 6.985 2.411 closs 0.1934 | eval score -98.09 at_target 0/200 first_hit 200 final_err_deg 7.009 3.392 final_speed 0.001 0.000 t 636s
+episode 116 score -77.54 at_target 0/200 first_hit 200 final_err_deg 6.634 0.489 closs 0.2046 t 643s
+episode 117 score -95.95 at_target 0/200 first_hit 200 final_err_deg 6.962 1.950 closs 0.2145 t 649s
+episode 118 score -109.70 at_target 3/200 first_hit 85 final_err_deg 6.001 1.260 closs 0.1813 t 655s
+episode 119 score -106.86 at_target 4/200 first_hit 79 final_err_deg 5.464 0.799 closs 0.1758 t 661s
+episode 120 score -101.42 at_target 3/200 first_hit 80 final_err_deg 5.917 2.246 closs 0.4006 | eval score -97.35 at_target 0/200 first_hit 200 final_err_deg 6.385 2.699 final_speed 0.012 0.005 t 668s
+episode 121 score -96.56 at_target 0/200 first_hit 200 final_err_deg 2.335 4.302 closs 0.4451 t 674s
+episode 122 score -95.96 at_target 0/200 first_hit 200 final_err_deg 6.989 4.361 closs 0.3293 t 681s
+episode 123 score -119.06 at_target 0/200 first_hit 200 final_err_deg 5.135 3.202 closs 0.1741 t 688s
+episode 124 score -92.97 at_target 0/200 first_hit 200 final_err_deg 3.168 2.493 closs 0.1636 t 694s
+episode 125 score -109.83 at_target 0/200 first_hit 200 final_err_deg 8.369 5.665 closs 0.8176 | eval score -111.47 at_target 0/200 first_hit 200 final_err_deg 8.926 7.137 final_speed 0.001 0.002 t 701s
+episode 126 score -115.80 at_target 1/200 first_hit 79 final_err_deg 9.058 3.801 closs 0.1565 t 708s
+episode 127 score -118.12 at_target 0/200 first_hit 200 final_err_deg 8.342 3.216 closs 0.3724 t 717s
+episode 128 score -82.27 at_target 0/200 first_hit 200 final_err_deg 5.480 2.082 closs 0.1816 t 724s
+episode 129 score -108.02 at_target 0/200 first_hit 200 final_err_deg 8.429 0.644 closs 0.1303 t 730s
+episode 130 score -104.40 at_target 2/200 first_hit 71 final_err_deg 5.210 0.885 closs 0.1970 | eval score -82.51 at_target 8/200 first_hit 104 final_err_deg 2.873 0.611 final_speed 0.030 0.008 *best* t 736s
+episode 131 score -101.80 at_target 0/200 first_hit 200 final_err_deg 2.469 0.801 closs 0.4658 t 742s
+episode 132 score -100.28 at_target 0/200 first_hit 200 final_err_deg 1.948 2.506 closs 0.1618 t 749s
+episode 133 score -103.15 at_target 0/200 first_hit 200 final_err_deg 3.660 0.409 closs 0.3561 t 755s
+episode 134 score -109.84 at_target 0/200 first_hit 200 final_err_deg 4.594 0.232 closs 0.1776 t 761s
+episode 135 score -99.61 at_target 0/200 first_hit 200 final_err_deg 5.062 1.333 closs 0.1958 | eval score -92.62 at_target 2/200 first_hit 65 final_err_deg 5.193 1.963 final_speed 0.007 0.001 t 767s
+episode 136 score -87.34 at_target 2/200 first_hit 67 final_err_deg 4.567 7.726 closs 0.7856 t 774s
+episode 137 score -106.08 at_target 0/200 first_hit 200 final_err_deg 6.841 8.712 closs 0.8435 t 780s
+episode 138 score -89.90 at_target 8/200 first_hit 157 final_err_deg 0.398 1.062 closs 0.1407 t 786s
+episode 139 score -70.94 at_target 34/200 first_hit 93 final_err_deg 0.689 1.450 closs 0.1643 t 792s
+episode 140 score -90.79 at_target 12/200 first_hit 85 final_err_deg 1.599 1.221 closs 0.1551 | eval score -89.35 at_target 3/200 first_hit 68 final_err_deg 4.796 1.863 final_speed 0.001 0.001 t 799s
+episode 141 score -113.55 at_target 0/200 first_hit 200 final_err_deg 5.909 2.868 closs 0.4836 t 805s
+episode 142 score -106.34 at_target 0/200 first_hit 200 final_err_deg 6.564 0.594 closs 0.2668 t 811s
+episode 143 score -114.18 at_target 1/200 first_hit 163 final_err_deg 4.375 2.121 closs 1.4312 t 817s
+episode 144 score -92.00 at_target 0/200 first_hit 200 final_err_deg 0.341 1.320 closs 0.3037 t 824s
+episode 145 score -68.52 at_target 2/200 first_hit 70 final_err_deg 1.381 0.884 closs 0.1313 | eval score -84.11 at_target 0/200 first_hit 200 final_err_deg 2.550 0.861 final_speed 0.061 0.104 t 831s
+episode 146 score -78.98 at_target 38/200 first_hit 116 final_err_deg 0.341 0.545 closs 0.1484 t 837s
+episode 147 score -80.93 at_target 13/200 first_hit 80 final_err_deg 0.633 1.120 closs 0.1784 t 843s
+episode 148 score -108.03 at_target 3/200 first_hit 198 final_err_deg 0.609 1.294 closs 0.4502 t 849s
+episode 149 score -91.52 at_target 0/200 first_hit 200 final_err_deg 1.275 0.616 closs 0.3922 t 856s
+episode 150 score -71.01 at_target 0/200 first_hit 200 final_err_deg 2.910 0.456 closs 0.1793 | eval score -88.65 at_target 0/200 first_hit 200 final_err_deg 4.706 0.926 final_speed 0.075 0.135 t 863s
+episode 151 score -90.52 at_target 7/200 first_hit 79 final_err_deg 3.476 1.176 closs 0.1964 t 870s
+episode 152 score -71.43 at_target 1/200 first_hit 65 final_err_deg 3.769 0.528 closs 0.1836 t 875s
+episode 153 score -94.45 at_target 2/200 first_hit 177 final_err_deg 3.470 0.677 closs 0.5464 t 881s
+episode 154 score -93.47 at_target 0/200 first_hit 200 final_err_deg 4.004 2.178 closs 0.8345 t 888s
+episode 155 score -88.98 at_target 0/200 first_hit 200 final_err_deg 3.306 2.788 closs 0.2473 | eval score -89.60 at_target 2/200 first_hit 69 final_err_deg 4.999 1.093 final_speed 0.082 0.158 t 894s
+episode 156 score -84.20 at_target 0/200 first_hit 200 final_err_deg 2.940 1.041 closs 0.1222 t 900s
+episode 157 score -104.63 at_target 0/200 first_hit 200 final_err_deg 2.505 3.737 closs 0.2029 t 906s
+episode 158 score -110.79 at_target 0/200 first_hit 200 final_err_deg 0.299 2.692 closs 0.2535 t 911s
+episode 159 score -69.74 at_target 1/200 first_hit 95 final_err_deg 1.192 2.771 closs 0.5639 t 918s
+episode 160 score -105.08 at_target 0/200 first_hit 200 final_err_deg 2.536 3.138 closs 0.2879 | eval score -88.74 at_target 0/200 first_hit 200 final_err_deg 2.172 2.884 final_speed 0.086 0.190 t 924s
+episode 161 score -95.13 at_target 3/200 first_hit 78 final_err_deg 2.468 3.174 closs 0.5457 t 930s
+episode 162 score -96.19 at_target 0/200 first_hit 200 final_err_deg 1.320 0.912 closs 0.2652 t 936s
+episode 163 score -81.99 at_target 0/200 first_hit 200 final_err_deg 1.565 1.014 closs 0.2765 t 942s
+episode 164 score -100.20 at_target 0/200 first_hit 200 final_err_deg 12.664 2.877 closs 0.8207 t 948s
+episode 165 score -109.82 at_target 1/200 first_hit 173 final_err_deg 1.409 0.993 closs 0.3274 | eval score -88.02 at_target 0/200 first_hit 200 final_err_deg 3.777 2.005 final_speed 0.066 0.126 t 954s
+episode 166 score -89.76 at_target 0/200 first_hit 200 final_err_deg 2.279 1.281 closs 0.3361 t 960s
+episode 167 score -99.87 at_target 0/200 first_hit 200 final_err_deg 4.388 3.776 closs 0.5048 t 966s
+episode 168 score -101.67 at_target 0/200 first_hit 200 final_err_deg 3.054 3.724 closs 0.3771 t 972s
+episode 169 score -84.74 at_target 0/200 first_hit 200 final_err_deg 1.298 1.648 closs 0.2702 t 979s
+episode 170 score -82.26 at_target 0/200 first_hit 200 final_err_deg 5.962 0.502 closs 0.2767 | eval score -90.30 at_target 0/200 first_hit 200 final_err_deg 4.895 0.588 final_speed 0.127 0.270 t 985s
+episode 171 score -107.94 at_target 0/200 first_hit 200 final_err_deg 3.172 2.528 closs 0.3270 t 990s
+episode 172 score -80.34 at_target 0/200 first_hit 200 final_err_deg 1.229 0.466 closs 0.3955 t 996s
+episode 173 score -86.84 at_target 0/200 first_hit 200 final_err_deg 3.880 1.287 closs 0.2054 t 1003s
+episode 174 score -74.65 at_target 0/200 first_hit 200 final_err_deg 4.916 0.961 closs 0.4029 t 1008s
+episode 175 score -97.15 at_target 0/200 first_hit 200 final_err_deg 5.722 1.421 closs 0.8998 | eval score -101.02 at_target 0/200 first_hit 200 final_err_deg 10.475 0.121 final_speed 0.013 0.013 t 1014s
+episode 176 score -107.96 at_target 0/200 first_hit 200 final_err_deg 10.980 5.315 closs 0.4180 t 1019s
+episode 177 score -72.05 at_target 0/200 first_hit 200 final_err_deg 1.095 1.966 closs 0.4052 t 1025s
+episode 178 score -90.41 at_target 0/200 first_hit 200 final_err_deg 5.723 0.470 closs 0.2951 t 1030s
+episode 179 score -97.59 at_target 0/200 first_hit 200 final_err_deg 4.608 1.502 closs 0.3220 t 1036s
+episode 180 score -93.64 at_target 0/200 first_hit 200 final_err_deg 3.430 0.418 closs 0.3281 | eval score -88.06 at_target 0/200 first_hit 200 final_err_deg 3.435 0.917 final_speed 0.099 0.193 t 1042s
+episode 181 score -102.88 at_target 0/200 first_hit 200 final_err_deg 7.757 2.683 closs 0.5767 t 1048s
+episode 182 score -97.60 at_target 0/200 first_hit 200 final_err_deg 6.409 4.332 closs 0.4609 t 1054s
+episode 183 score -99.25 at_target 0/200 first_hit 200 final_err_deg 5.463 3.169 closs 0.2759 t 1061s
+episode 184 score -117.59 at_target 7/200 first_hit 122 final_err_deg 3.819 0.949 closs 0.3337 t 1067s
+episode 185 score -118.15 at_target 2/200 first_hit 77 final_err_deg 13.152 7.877 closs 0.9194 | eval score -101.90 at_target 0/200 first_hit 200 final_err_deg 10.745 3.402 final_speed 0.105 0.215 t 1073s
+episode 186 score -125.75 at_target 0/200 first_hit 200 final_err_deg 17.577 11.000 closs 0.7559 t 1079s
+episode 187 score -128.91 at_target 0/200 first_hit 200 final_err_deg 18.695 10.516 closs 0.2398 t 1085s
+episode 188 score -125.22 at_target 4/200 first_hit 73 final_err_deg 20.416 10.207 closs 0.3688 t 1090s
+episode 189 score -111.89 at_target 0/200 first_hit 200 final_err_deg 3.134 2.712 closs 0.9544 t 1096s
+episode 190 score -94.98 at_target 0/200 first_hit 200 final_err_deg 3.385 1.428 closs 0.3088 | eval score -83.32 at_target 0/200 first_hit 200 final_err_deg 0.226 2.109 final_speed 0.026 0.058 t 1102s
+episode 191 score -93.16 at_target 0/200 first_hit 200 final_err_deg 1.061 1.892 closs 0.5270 t 1107s
+episode 192 score -103.96 at_target 0/200 first_hit 200 final_err_deg 5.979 1.573 closs 0.4328 t 1113s
+episode 193 score -80.82 at_target 0/200 first_hit 200 final_err_deg 5.683 1.436 closs 0.2484 t 1119s
+episode 194 score -91.96 at_target 6/200 first_hit 127 final_err_deg 6.496 2.280 closs 0.4027 t 1125s
+episode 195 score -115.78 at_target 0/200 first_hit 200 final_err_deg 7.445 9.159 closs 8.9144 | eval score -474.84 at_target 0/200 first_hit 200 final_err_deg 196.992 33.700 final_speed 3.485 2.021 t 1131s
+episode 196 score -119.23 at_target 0/200 first_hit 200 final_err_deg 15.470 2.814 closs 0.7551 t 1136s
+episode 197 score -128.67 at_target 0/200 first_hit 200 final_err_deg 13.378 1.164 closs 0.1767 t 1142s
+episode 198 score -126.63 at_target 0/200 first_hit 200 final_err_deg 8.296 5.013 closs 0.1594 t 1148s
+episode 199 score -92.52 at_target 0/200 first_hit 200 final_err_deg 6.743 3.566 closs 0.2193 t 1154s
+episode 200 score -91.62 at_target 0/200 first_hit 200 final_err_deg 1.573 3.923 closs 0.1546 | eval score -84.47 at_target 0/200 first_hit 200 final_err_deg 3.301 0.040 final_speed 0.000 0.001 t 1160s
+episode 201 score -114.57 at_target 0/200 first_hit 200 final_err_deg 3.977 8.266 closs 0.2397 t 1165s
+episode 202 score -88.62 at_target 0/200 first_hit 200 final_err_deg 2.805 0.884 closs 0.2429 t 1172s
+episode 203 score -114.78 at_target 0/200 first_hit 200 final_err_deg 3.569 2.998 closs 0.3598 t 1177s
+episode 204 score -86.27 at_target 3/200 first_hit 90 final_err_deg 1.474 1.101 closs 0.4417 t 1183s
+episode 205 score -104.22 at_target 0/200 first_hit 200 final_err_deg 1.143 1.082 closs 0.3394 | eval score -85.00 at_target 0/200 first_hit 200 final_err_deg 0.138 2.431 final_speed 0.008 0.007 t 1189s
+episode 206 score -91.67 at_target 0/200 first_hit 200 final_err_deg 0.828 2.360 closs 0.3213 t 1195s
+episode 207 score -90.69 at_target 0/200 first_hit 200 final_err_deg 1.445 3.268 closs 0.3329 t 1200s
+episode 208 score -151.41 at_target 0/200 first_hit 200 final_err_deg 27.539 14.737 closs 0.5120 t 1206s
+episode 209 score -154.75 at_target 0/200 first_hit 200 final_err_deg 27.840 12.788 closs 0.4837 t 1211s
+episode 210 score -143.66 at_target 0/200 first_hit 200 final_err_deg 25.731 8.993 closs 0.4429 | eval score -144.53 at_target 0/200 first_hit 200 final_err_deg 26.554 7.538 final_speed 0.012 0.005 t 1217s
+episode 211 score -133.84 at_target 0/200 first_hit 200 final_err_deg 20.575 6.194 closs 0.3443 t 1223s
+episode 212 score -141.26 at_target 1/200 first_hit 69 final_err_deg 20.619 7.545 closs 0.3487 t 1229s
+episode 213 score -109.75 at_target 0/200 first_hit 200 final_err_deg 18.980 6.422 closs 0.4270 t 1235s
+episode 214 score -112.85 at_target 0/200 first_hit 200 final_err_deg 8.680 6.302 closs 0.5091 t 1240s
+episode 215 score -100.11 at_target 0/200 first_hit 200 final_err_deg 4.428 4.043 closs 0.9095 | eval score -95.06 at_target 0/200 first_hit 200 final_err_deg 7.056 1.710 final_speed 0.005 0.002 t 1246s
+episode 216 score -96.60 at_target 1/200 first_hit 90 final_err_deg 2.508 2.471 closs 0.7330 t 1252s
+episode 217 score -88.88 at_target 0/200 first_hit 200 final_err_deg 1.795 3.908 closs 0.6565 t 1257s
+episode 218 score -91.48 at_target 0/200 first_hit 200 final_err_deg 6.004 3.711 closs 1.1465 t 1263s
+episode 219 score -94.79 at_target 0/200 first_hit 200 final_err_deg 3.422 1.705 closs 0.7275 t 1268s
+episode 220 score -79.25 at_target 0/200 first_hit 200 final_err_deg 2.807 1.982 closs 0.2601 | eval score -95.99 at_target 0/200 first_hit 200 final_err_deg 6.122 3.112 final_speed 0.001 0.001 t 1274s
+episode 221 score -98.83 at_target 6/200 first_hit 175 final_err_deg 1.077 1.023 closs 0.4209 t 1280s
+episode 222 score -107.88 at_target 6/200 first_hit 162 final_err_deg 1.347 0.543 closs 0.2215 t 1286s
+episode 223 score -103.12 at_target 0/200 first_hit 200 final_err_deg 2.646 1.822 closs 1.2133 t 1292s
+episode 224 score -110.32 at_target 0/200 first_hit 200 final_err_deg 4.360 1.468 closs 1.0629 t 1298s
+episode 225 score -96.31 at_target 0/200 first_hit 200 final_err_deg 4.324 5.004 closs 0.5094 | eval score -91.37 at_target 0/200 first_hit 200 final_err_deg 3.344 4.572 final_speed 0.001 0.001 t 1304s
+episode 226 score -110.21 at_target 0/200 first_hit 200 final_err_deg 3.025 6.318 closs 0.3737 t 1310s
+episode 227 score -107.50 at_target 0/200 first_hit 200 final_err_deg 1.614 1.788 closs 0.2989 t 1317s
+episode 228 score -111.64 at_target 1/200 first_hit 174 final_err_deg 1.089 2.766 closs 0.7338 t 1326s
+episode 229 score -108.48 at_target 0/200 first_hit 200 final_err_deg 10.743 12.114 closs 1.7698 t 1332s
+episode 230 score -191.09 at_target 0/200 first_hit 200 final_err_deg 40.762 22.306 closs 0.5539 | eval score -169.61 at_target 0/200 first_hit 200 final_err_deg 30.425 17.634 final_speed 0.081 0.029 t 1338s
+episode 231 score -174.05 at_target 0/200 first_hit 200 final_err_deg 31.695 15.934 closs 0.4897 t 1344s
+episode 232 score -172.88 at_target 0/200 first_hit 200 final_err_deg 31.058 14.779 closs 0.3126 t 1351s
+episode 233 score -133.49 at_target 0/200 first_hit 200 final_err_deg 20.879 7.798 closs 0.4245 t 1358s
+episode 234 score -111.62 at_target 0/200 first_hit 200 final_err_deg 4.860 4.967 closs 0.4012 t 1364s
+episode 235 score -102.37 at_target 0/200 first_hit 200 final_err_deg 2.441 6.147 closs 2.8750 | eval score -95.86 at_target 0/200 first_hit 200 final_err_deg 6.592 0.825 final_speed 0.001 0.002 t 1370s
+episode 236 score -87.11 at_target 0/200 first_hit 200 final_err_deg 6.648 3.030 closs 0.3569 t 1376s
+episode 237 score -96.71 at_target 0/200 first_hit 200 final_err_deg 4.283 3.470 closs 0.3235 t 1382s
+episode 238 score -86.07 at_target 0/200 first_hit 200 final_err_deg 2.215 4.057 closs 0.3124 t 1388s
+episode 239 score -101.87 at_target 0/200 first_hit 200 final_err_deg 1.490 5.349 closs 0.3095 t 1395s
+episode 240 score -99.09 at_target 0/200 first_hit 200 final_err_deg 3.557 6.692 closs 0.7235 | eval score -92.36 at_target 0/200 first_hit 200 final_err_deg 3.547 3.502 final_speed 0.000 0.000 t 1401s
+episode 241 score -91.47 at_target 0/200 first_hit 200 final_err_deg 5.550 3.840 closs 0.6009 t 1407s
+episode 242 score -86.74 at_target 0/200 first_hit 200 final_err_deg 3.068 3.693 closs 0.7251 t 1414s
+episode 243 score -101.14 at_target 0/200 first_hit 200 final_err_deg 1.259 3.471 closs 1.4316 t 1420s
+episode 244 score -114.19 at_target 0/200 first_hit 200 final_err_deg 1.407 8.652 closs 0.8163 t 1426s
+episode 245 score -96.19 at_target 0/200 first_hit 200 final_err_deg 1.606 4.778 closs 0.3727 | eval score -90.09 at_target 0/200 first_hit 200 final_err_deg 1.337 4.607 final_speed 0.138 0.412 t 1432s
+episode 246 score -110.12 at_target 0/200 first_hit 200 final_err_deg 3.227 6.214 closs 0.5001 t 1439s
+episode 247 score -109.20 at_target 0/200 first_hit 200 final_err_deg 1.222 4.078 closs 1.1099 t 1444s
+episode 248 score -107.67 at_target 0/200 first_hit 200 final_err_deg 3.976 6.735 closs 4.7467 t 1451s
+episode 249 score -121.32 at_target 0/200 first_hit 200 final_err_deg 2.123 8.191 closs 0.4878 t 1457s
+episode 250 score -103.43 at_target 0/200 first_hit 200 final_err_deg 1.732 8.246 closs 0.2114 | eval score -102.83 at_target 0/200 first_hit 200 final_err_deg 1.903 8.226 final_speed 0.118 0.241 t 1463s
+episode 251 score -114.47 at_target 0/200 first_hit 200 final_err_deg 0.955 8.995 closs 0.2795 t 1470s
+episode 252 score -99.35 at_target 0/200 first_hit 200 final_err_deg 1.224 10.364 closs 0.2060 t 1476s
+episode 253 score -101.78 at_target 0/200 first_hit 200 final_err_deg 4.279 12.790 closs 0.2961 t 1482s
+episode 254 score -104.44 at_target 0/200 first_hit 200 final_err_deg 1.670 8.728 closs 0.3136 t 1489s
+episode 255 score -148.48 at_target 0/200 first_hit 200 final_err_deg 14.024 14.215 closs 0.3823 | eval score -131.62 at_target 0/200 first_hit 200 final_err_deg 8.756 15.626 final_speed 0.000 0.001 t 1496s
+episode 256 score -112.36 at_target 0/200 first_hit 200 final_err_deg 1.684 8.018 closs 0.5293 t 1502s
+episode 257 score -124.54 at_target 0/200 first_hit 200 final_err_deg 8.835 12.906 closs 0.4890 t 1508s
+episode 258 score -110.96 at_target 0/200 first_hit 200 final_err_deg 0.413 9.646 closs 0.7288 t 1515s
+episode 259 score -122.04 at_target 0/200 first_hit 200 final_err_deg 13.081 15.560 closs 0.7500 t 1521s
+episode 260 score -156.49 at_target 0/200 first_hit 200 final_err_deg 12.984 15.236 closs 0.4911 | eval score -148.54 at_target 0/200 first_hit 200 final_err_deg 14.819 16.926 final_speed 0.155 0.266 t 1528s
+episode 261 score -152.66 at_target 0/200 first_hit 200 final_err_deg 14.036 18.693 closs 0.4671 t 1534s
+episode 262 score -125.02 at_target 0/200 first_hit 200 final_err_deg 2.000 8.964 closs 0.4535 t 1540s
+episode 263 score -108.44 at_target 0/200 first_hit 200 final_err_deg 5.433 10.030 closs 0.4665 t 1546s
+episode 264 score -162.75 at_target 0/200 first_hit 200 final_err_deg 16.035 20.248 closs 0.5678 t 1552s
+episode 265 score -178.90 at_target 0/200 first_hit 200 final_err_deg 30.353 22.596 closs 0.5366 | eval score -172.28 at_target 0/200 first_hit 200 final_err_deg 23.487 19.919 final_speed 0.121 0.236 t 1559s
+episode 266 score -167.19 at_target 0/200 first_hit 200 final_err_deg 22.099 19.812 closs 0.8749 t 1565s
+episode 267 score -162.76 at_target 0/200 first_hit 200 final_err_deg 24.369 19.846 closs 0.9731 t 1571s
+episode 268 score -171.68 at_target 0/200 first_hit 200 final_err_deg 19.496 18.740 closs 0.9888 t 1578s
+episode 269 score -158.56 at_target 0/200 first_hit 200 final_err_deg 22.643 18.670 closs 0.7586 t 1584s
+episode 270 score -149.10 at_target 0/200 first_hit 200 final_err_deg 20.146 15.007 closs 1.1900 | eval score -145.88 at_target 0/200 first_hit 200 final_err_deg 17.597 13.775 final_speed 0.000 0.000 t 1591s
+episode 271 score -162.36 at_target 0/200 first_hit 200 final_err_deg 20.176 14.578 closs 0.4935 t 1597s
+episode 272 score -105.69 at_target 0/200 first_hit 200 final_err_deg 3.159 5.238 closs 0.6916 t 1603s
+episode 273 score -122.40 at_target 0/200 first_hit 200 final_err_deg 4.045 2.758 closs 0.2976 t 1609s
+episode 274 score -121.67 at_target 0/200 first_hit 200 final_err_deg 5.156 9.629 closs 0.2842 t 1615s
+episode 275 score -117.06 at_target 0/200 first_hit 200 final_err_deg 2.008 16.233 closs 0.8469 | eval score -121.84 at_target 0/200 first_hit 200 final_err_deg 2.416 15.069 final_speed 0.269 1.060 t 1622s
+episode 276 score -95.15 at_target 0/200 first_hit 200 final_err_deg 2.103 9.014 closs 0.4039 t 1629s
+episode 277 score -114.56 at_target 0/200 first_hit 200 final_err_deg 4.409 2.872 closs 0.9983 t 1635s
+episode 278 score -102.20 at_target 0/200 first_hit 200 final_err_deg 4.628 0.980 closs 1.8690 t 1642s
+episode 279 score -107.47 at_target 0/200 first_hit 200 final_err_deg 6.373 1.669 closs 0.4729 t 1648s
+episode 280 score -103.82 at_target 0/200 first_hit 200 final_err_deg 0.922 2.958 closs 0.3063 | eval score -101.98 at_target 0/200 first_hit 200 final_err_deg 2.408 8.193 final_speed 0.000 0.000 t 1655s
+episode 281 score -132.50 at_target 0/200 first_hit 200 final_err_deg 4.470 14.462 closs 0.8776 t 1661s
+episode 282 score -111.89 at_target 0/200 first_hit 200 final_err_deg 11.360 4.579 closs 0.2724 t 1667s
+episode 283 score -127.12 at_target 0/200 first_hit 200 final_err_deg 11.919 5.006 closs 0.4754 t 1674s
+episode 284 score -103.53 at_target 0/200 first_hit 200 final_err_deg 5.828 4.143 closs 0.2739 t 1680s
+episode 285 score -93.36 at_target 0/200 first_hit 200 final_err_deg 5.626 4.996 closs 0.2863 | eval score -120.32 at_target 0/200 first_hit 200 final_err_deg 1.832 15.598 final_speed 0.001 0.003 t 1687s
+episode 286 score -93.49 at_target 0/200 first_hit 200 final_err_deg 3.908 1.350 closs 0.4966 t 1693s
+episode 287 score -104.47 at_target 0/200 first_hit 200 final_err_deg 4.760 14.832 closs 1.4635 t 1699s
+episode 288 score -126.63 at_target 0/200 first_hit 200 final_err_deg 0.401 12.473 closs 0.4351 t 1705s
+episode 289 score -119.93 at_target 0/200 first_hit 200 final_err_deg 0.625 11.509 closs 0.2746 t 1711s
+episode 290 score -129.72 at_target 0/200 first_hit 200 final_err_deg 5.972 11.312 closs 0.5230 | eval score -128.45 at_target 0/200 first_hit 200 final_err_deg 6.097 12.747 final_speed 0.165 0.406 t 1717s
+episode 291 score -133.32 at_target 0/200 first_hit 200 final_err_deg 7.850 12.292 closs 0.4280 t 1724s
+episode 292 score -115.98 at_target 0/200 first_hit 200 final_err_deg 6.425 7.013 closs 0.6525 t 1730s
+episode 293 score -141.56 at_target 0/200 first_hit 200 final_err_deg 12.958 8.496 closs 0.3729 t 1736s
+episode 294 score -115.56 at_target 0/200 first_hit 200 final_err_deg 13.434 6.399 closs 0.1805 t 1741s
+episode 295 score -111.09 at_target 0/200 first_hit 200 final_err_deg 5.151 5.451 closs 0.2323 | eval score -101.29 at_target 0/200 first_hit 200 final_err_deg 0.542 8.343 final_speed 0.001 0.000 t 1749s
+episode 296 score -128.76 at_target 0/200 first_hit 200 final_err_deg 1.476 9.022 closs 0.4022 t 1755s
+episode 297 score -107.00 at_target 0/200 first_hit 200 final_err_deg 3.768 8.317 closs 0.3895 t 1762s
+episode 298 score -121.43 at_target 0/200 first_hit 200 final_err_deg 1.365 8.602 closs 1.2146 t 1769s
+episode 299 score -110.44 at_target 0/200 first_hit 200 final_err_deg 9.493 1.984 closs 0.2240 t 1775s
+episode 300 score -97.47 at_target 0/200 first_hit 200 final_err_deg 6.214 3.591 closs 0.6942 | eval score -108.15 at_target 0/200 first_hit 200 final_err_deg 3.206 9.041 final_speed 0.000 0.000 t 1782s
+episode 301 score -107.40 at_target 0/200 first_hit 200 final_err_deg 4.159 6.541 closs 0.3536 t 1789s
+episode 302 score -100.34 at_target 0/200 first_hit 200 final_err_deg 1.807 9.805 closs 0.2075 t 1795s
+episode 303 score -117.45 at_target 0/200 first_hit 200 final_err_deg 3.351 8.626 closs 0.2860 t 1802s
+episode 304 score -111.49 at_target 0/200 first_hit 200 final_err_deg 4.423 0.844 closs 0.3838 t 1807s
+episode 305 score -79.02 at_target 0/200 first_hit 200 final_err_deg 3.332 1.992 closs 0.2983 | eval score -91.03 at_target 0/200 first_hit 200 final_err_deg 2.032 2.669 final_speed 0.012 0.013 t 1814s
+episode 306 score -110.79 at_target 0/200 first_hit 200 final_err_deg 1.674 3.070 closs 0.3209 t 1821s
+episode 307 score -104.60 at_target 0/200 first_hit 200 final_err_deg 4.456 8.943 closs 0.5686 t 1827s
+episode 308 score -127.92 at_target 0/200 first_hit 200 final_err_deg 4.323 12.117 closs 0.8710 t 1834s
+episode 309 score -108.19 at_target 0/200 first_hit 200 final_err_deg 4.982 7.750 closs 0.4015 t 1841s
+episode 310 score -129.54 at_target 0/200 first_hit 200 final_err_deg 6.275 10.350 closs 0.2467 | eval score -120.50 at_target 0/200 first_hit 200 final_err_deg 6.405 9.967 final_speed 0.001 0.003 t 1848s
+episode 311 score -105.33 at_target 0/200 first_hit 200 final_err_deg 7.977 6.811 closs 0.1518 t 1854s
+episode 312 score -96.48 at_target 0/200 first_hit 200 final_err_deg 7.846 7.541 closs 0.4062 t 1861s
+episode 313 score -122.67 at_target 0/200 first_hit 200 final_err_deg 5.485 6.961 closs 0.4244 t 1867s
+episode 314 score -108.32 at_target 0/200 first_hit 200 final_err_deg 10.251 3.454 closs 0.7254 t 1874s
+episode 315 score -119.76 at_target 0/200 first_hit 200 final_err_deg 2.958 6.739 closs 0.4584 | eval score -96.74 at_target 0/200 first_hit 200 final_err_deg 1.664 6.146 final_speed 0.000 0.000 t 1880s
+episode 316 score -110.15 at_target 0/200 first_hit 200 final_err_deg 5.534 9.807 closs 0.1426 t 1887s
+episode 317 score -127.22 at_target 0/200 first_hit 200 final_err_deg 6.458 9.641 closs 0.2112 t 1894s
+episode 318 score -119.66 at_target 0/200 first_hit 200 final_err_deg 5.865 7.858 closs 0.1792 t 1900s
+episode 319 score -111.26 at_target 0/200 first_hit 200 final_err_deg 1.081 7.278 closs 0.7925 t 1906s
+episode 320 score -98.17 at_target 0/200 first_hit 200 final_err_deg 2.040 4.854 closs 0.1573 | eval score -102.99 at_target 0/200 first_hit 200 final_err_deg 1.455 8.687 final_speed 0.001 0.000 t 1913s
+episode 321 score -88.95 at_target 0/200 first_hit 200 final_err_deg 1.868 7.816 closs 0.2057 t 1920s
+episode 322 score -107.13 at_target 0/200 first_hit 200 final_err_deg 0.702 5.604 closs 0.2297 t 1927s
+episode 323 score -100.34 at_target 0/200 first_hit 200 final_err_deg 2.988 4.849 closs 0.2508 t 1933s
+episode 324 score -119.64 at_target 0/200 first_hit 200 final_err_deg 8.615 8.110 closs 1.5937 t 1940s
+episode 325 score -107.52 at_target 0/200 first_hit 200 final_err_deg 3.420 4.074 closs 0.1412 | eval score -94.85 at_target 0/200 first_hit 200 final_err_deg 2.962 2.968 final_speed 0.003 0.007 t 1947s
+episode 326 score -99.51 at_target 0/200 first_hit 200 final_err_deg 3.530 3.481 closs 0.1537 t 1953s
+episode 327 score -106.24 at_target 0/200 first_hit 200 final_err_deg 3.980 4.854 closs 0.1968 t 1960s
+episode 328 score -109.81 at_target 0/200 first_hit 200 final_err_deg 4.651 4.962 closs 0.1532 t 1967s
+episode 329 score -107.06 at_target 0/200 first_hit 200 final_err_deg 5.315 6.256 closs 0.1527 t 1974s
+episode 330 score -114.44 at_target 0/200 first_hit 200 final_err_deg 4.200 6.109 closs 0.5132 | eval score -101.89 at_target 0/200 first_hit 200 final_err_deg 3.705 6.701 final_speed 0.000 0.000 t 1981s
+episode 331 score -93.41 at_target 0/200 first_hit 200 final_err_deg 6.422 5.565 closs 0.2344 t 1987s
+episode 332 score -121.42 at_target 0/200 first_hit 200 final_err_deg 0.850 8.043 closs 0.2112 t 1994s
+episode 333 score -95.91 at_target 0/200 first_hit 200 final_err_deg 8.580 6.392 closs 0.4047 t 2000s
+episode 334 score -103.95 at_target 0/200 first_hit 200 final_err_deg 6.667 3.584 closs 0.2424 t 2007s
+episode 335 score -118.00 at_target 0/200 first_hit 200 final_err_deg 7.796 3.840 closs 0.2970 | eval score -98.42 at_target 0/200 first_hit 200 final_err_deg 6.100 2.344 final_speed 0.112 0.320 t 2014s
+episode 336 score -111.76 at_target 0/200 first_hit 200 final_err_deg 7.300 2.519 closs 0.4593 t 2022s
+episode 337 score -105.80 at_target 0/200 first_hit 200 final_err_deg 7.901 3.753 closs 0.6495 t 2029s
+episode 338 score -104.17 at_target 0/200 first_hit 200 final_err_deg 6.213 3.335 closs 0.9001 t 2035s
+episode 339 score -86.24 at_target 0/200 first_hit 200 final_err_deg 0.681 6.323 closs 0.1197 t 2043s
+episode 340 score -108.38 at_target 0/200 first_hit 200 final_err_deg 2.755 2.761 closs 0.2624 | eval score -95.73 at_target 0/200 first_hit 200 final_err_deg 4.521 2.733 final_speed 0.004 0.011 t 2051s
+episode 341 score -120.47 at_target 0/200 first_hit 200 final_err_deg 11.824 6.853 closs 0.3247 t 2060s
+episode 342 score -97.05 at_target 0/200 first_hit 200 final_err_deg 9.742 1.771 closs 0.1745 t 2067s
+episode 343 score -95.93 at_target 0/200 first_hit 200 final_err_deg 6.413 3.371 closs 0.2155 t 2074s
+episode 344 score -133.00 at_target 0/200 first_hit 200 final_err_deg 17.060 14.715 closs 0.9309 t 2081s
+episode 345 score -87.22 at_target 0/200 first_hit 200 final_err_deg 4.310 2.830 closs 0.6986 | eval score -88.73 at_target 0/200 first_hit 200 final_err_deg 3.134 2.419 final_speed 0.000 0.000 t 2088s
+episode 346 score -88.14 at_target 0/200 first_hit 200 final_err_deg 3.510 2.738 closs 0.1578 t 2096s
+episode 347 score -103.16 at_target 3/200 first_hit 85 final_err_deg 3.351 3.096 closs 0.1871 t 2104s
+episode 348 score -88.64 at_target 3/200 first_hit 78 final_err_deg 0.639 1.101 closs 0.3683 t 2112s
+episode 349 score -107.68 at_target 0/200 first_hit 200 final_err_deg 3.530 2.747 closs 0.6834 t 2119s
+episode 350 score -83.01 at_target 0/200 first_hit 200 final_err_deg 0.923 2.364 closs 0.1956 | eval score -87.26 at_target 0/200 first_hit 200 final_err_deg 3.190 1.527 final_speed 0.001 0.000 t 2127s
+episode 351 score -99.18 at_target 0/200 first_hit 200 final_err_deg 4.571 4.122 closs 0.2278 t 2134s
+episode 352 score -103.35 at_target 0/200 first_hit 200 final_err_deg 9.613 3.679 closs 0.4344 t 2141s
+episode 353 score -105.82 at_target 8/200 first_hit 193 final_err_deg 1.565 1.109 closs 0.3429 t 2148s
+episode 354 score -95.02 at_target 0/200 first_hit 200 final_err_deg 2.257 0.429 closs 0.1407 t 2154s
+episode 355 score -83.80 at_target 0/200 first_hit 200 final_err_deg 0.571 2.407 closs 0.3440 | eval score -89.08 at_target 0/200 first_hit 200 final_err_deg 1.000 4.315 final_speed 0.000 0.000 t 2161s
+episode 356 score -78.58 at_target 0/200 first_hit 200 final_err_deg 3.661 0.866 closs 0.3332 t 2169s
+episode 357 score -79.23 at_target 0/200 first_hit 200 final_err_deg 0.302 1.553 closs 0.3649 t 2176s
+episode 358 score -99.18 at_target 0/200 first_hit 200 final_err_deg 6.398 3.772 closs 0.2881 t 2183s
+episode 359 score -92.06 at_target 0/200 first_hit 200 final_err_deg 0.283 0.963 closs 0.1458 t 2191s
+episode 360 score -75.67 at_target 17/200 first_hit 82 final_err_deg 2.777 0.843 closs 0.6555 | eval score -83.08 at_target 0/200 first_hit 200 final_err_deg 0.468 3.074 final_speed 0.020 0.029 t 2198s
+episode 361 score -74.65 at_target 0/200 first_hit 200 final_err_deg 0.312 1.521 closs 0.1988 t 2206s
+episode 362 score -84.54 at_target 0/200 first_hit 200 final_err_deg 1.431 1.325 closs 0.3666 t 2213s
+episode 363 score -98.23 at_target 7/200 first_hit 92 final_err_deg 6.811 4.423 closs 0.2802 t 2220s
+episode 364 score -105.01 at_target 0/200 first_hit 200 final_err_deg 2.760 1.295 closs 0.4579 t 2227s
+episode 365 score -104.44 at_target 0/200 first_hit 200 final_err_deg 0.483 2.664 closs 1.9272 | eval score -85.52 at_target 0/200 first_hit 200 final_err_deg 2.001 2.129 final_speed 0.000 0.000 t 2235s
+episode 366 score -97.50 at_target 0/200 first_hit 200 final_err_deg 3.329 0.689 closs 0.3112 t 2242s
+episode 367 score -112.93 at_target 0/200 first_hit 200 final_err_deg 4.587 0.685 closs 0.1332 t 2249s
+episode 368 score -90.14 at_target 0/200 first_hit 200 final_err_deg 4.630 2.517 closs 0.1275 t 2257s
+episode 369 score -98.11 at_target 0/200 first_hit 200 final_err_deg 4.398 0.822 closs 0.1485 t 2263s
+episode 370 score -108.32 at_target 0/200 first_hit 200 final_err_deg 2.267 2.858 closs 0.2948 | eval score -108.20 at_target 0/200 first_hit 200 final_err_deg 7.206 11.830 final_speed 0.072 0.093 t 2270s
+episode 371 score -108.72 at_target 0/200 first_hit 200 final_err_deg 7.167 7.020 closs 0.2207 t 2277s
+episode 372 score -95.62 at_target 0/200 first_hit 200 final_err_deg 6.250 0.906 closs 0.2047 t 2284s
+episode 373 score -89.55 at_target 0/200 first_hit 200 final_err_deg 8.065 2.442 closs 0.1672 t 2291s
+episode 374 score -107.19 at_target 0/200 first_hit 200 final_err_deg 8.067 1.606 closs 0.1540 t 2298s
+episode 375 score -102.55 at_target 0/200 first_hit 200 final_err_deg 9.047 1.096 closs 0.2800 | eval score -102.54 at_target 0/200 first_hit 200 final_err_deg 10.204 0.957 final_speed 0.002 0.003 t 2305s
+episode 376 score -94.12 at_target 0/200 first_hit 200 final_err_deg 8.224 2.145 closs 0.4932 t 2313s
+episode 377 score -131.46 at_target 0/200 first_hit 200 final_err_deg 11.493 6.514 closs 1.3805 t 2320s
+episode 378 score -100.40 at_target 0/200 first_hit 200 final_err_deg 1.967 2.717 closs 0.1975 t 2327s
+episode 379 score -106.29 at_target 0/200 first_hit 200 final_err_deg 7.769 4.890 closs 0.6717 t 2335s
+episode 380 score -82.74 at_target 0/200 first_hit 200 final_err_deg 2.599 1.566 closs 0.2321 | eval score -87.17 at_target 0/200 first_hit 200 final_err_deg 1.927 3.727 final_speed 0.036 0.006 t 2342s
+episode 381 score -87.96 at_target 0/200 first_hit 200 final_err_deg 9.271 0.846 closs 0.1036 t 2349s
+episode 382 score -146.03 at_target 0/200 first_hit 200 final_err_deg 13.820 5.602 closs 0.3358 t 2355s
+episode 383 score -107.41 at_target 0/200 first_hit 200 final_err_deg 10.502 3.326 closs 0.6194 t 2362s
+episode 384 score -109.86 at_target 0/200 first_hit 200 final_err_deg 12.109 6.437 closs 0.2489 t 2369s
+episode 385 score -100.77 at_target 0/200 first_hit 200 final_err_deg 7.361 3.717 closs 0.3393 | eval score -101.80 at_target 0/200 first_hit 200 final_err_deg 7.718 3.538 final_speed 0.001 0.002 t 2377s
+episode 386 score -99.15 at_target 0/200 first_hit 200 final_err_deg 6.510 4.245 closs 0.1409 t 2384s
+episode 387 score -120.35 at_target 0/200 first_hit 200 final_err_deg 9.871 7.084 closs 0.1948 t 2392s
+episode 388 score -114.37 at_target 0/200 first_hit 200 final_err_deg 12.700 7.211 closs 1.2727 t 2399s
+episode 389 score -107.99 at_target 1/200 first_hit 70 final_err_deg 7.573 6.557 closs 0.4635 t 2406s
+episode 390 score -114.75 at_target 0/200 first_hit 200 final_err_deg 8.999 15.923 closs 3.5205 | eval score -140.51 at_target 0/200 first_hit 200 final_err_deg 9.955 16.154 final_speed 0.002 0.002 t 2414s
+episode 391 score -81.88 at_target 0/200 first_hit 200 final_err_deg 1.719 0.691 closs 0.4652 t 2421s
+episode 392 score -107.80 at_target 0/200 first_hit 200 final_err_deg 2.627 0.542 closs 0.1371 t 2428s
+episode 393 score -84.34 at_target 0/200 first_hit 200 final_err_deg 0.591 1.705 closs 0.1097 t 2436s
+episode 394 score -101.74 at_target 3/200 first_hit 185 final_err_deg 2.852 1.869 closs 0.2472 t 2443s
+episode 395 score -138.03 at_target 0/200 first_hit 200 final_err_deg 14.938 22.357 closs 0.3898 | eval score -112.95 at_target 0/200 first_hit 200 final_err_deg 10.697 15.068 final_speed 0.166 0.270 t 2450s
+episode 396 score -132.44 at_target 0/200 first_hit 200 final_err_deg 8.751 12.918 closs 0.3188 t 2457s
+episode 397 score -132.06 at_target 0/200 first_hit 200 final_err_deg 8.927 11.408 closs 0.2050 t 2464s
+episode 398 score -120.26 at_target 0/200 first_hit 200 final_err_deg 10.263 13.005 closs 0.1923 t 2472s
+episode 399 score -112.74 at_target 0/200 first_hit 200 final_err_deg 5.717 7.859 closs 0.2874 | eval score -99.33 at_target 0/200 first_hit 200 final_err_deg 5.712 8.522 final_speed 0.047 0.071 t 2481s
+# done, best eval score -82.51

@@ -21,3 +21,5 @@ results_seeds.png
 !results/angle45_torque5/train.log
 /results_angle45_seeds.md
 /results_angle45_seeds.png
+# Manipulator stage: keep the copied training logs under results/
+!manipulator/results/ddpg/logs/**/train.log

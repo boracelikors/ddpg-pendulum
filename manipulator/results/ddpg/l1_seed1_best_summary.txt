@@ -1,0 +1,16 @@
+checkpoint: best eval, 4.0 s from q=[0,0]
+DDPG:
+  final_err_rad            [0.00386, 0.00281]
+  mean_err_last_0.5s_rad   [0.00386, 0.00281]
+  settling_time_s          0.741
+  peak_abs_tau_Nm          [59.99992, 19.99880]
+  final_tau_Nm             [14.11148, -3.21822]
+  peak_overshoot_rad       [0.00000, 0.00000]
+PD (parat.m, 2 s):
+  final_err_rad            [0.00175, 0.00065]
+  mean_err_last_0.5s_rad   [0.00175, 0.00065]
+  settling_time_s          0.110
+  peak_abs_tau_Nm          [9870.29886, 5000.00000]
+  final_tau_Nm             [14.01510, -3.25807]
+  peak_overshoot_rad       [0.04041, 0.00607]
+gravity torque at q_ref: [13.96026789 -3.26592037] Nm
